@@ -183,6 +183,25 @@ type InterfaceBundleEtherSubinterface struct {
 	L2transportEncapsulationListExtendedDot1adPayloadEthertypePppoe types.Bool                                                                      `tfsdk:"l2transport_encapsulation_list_extended_dot1ad_payload_ethertype_pppoe"`
 	L2transportEncapsulationListExtendedDot1adIngressSourceMac      types.String                                                                    `tfsdk:"l2transport_encapsulation_list_extended_dot1ad_ingress_source_mac"`
 	L2transportEncapsulationListExtendedDot1adIngressDestinationMac types.String                                                                    `tfsdk:"l2transport_encapsulation_list_extended_dot1ad_ingress_destination_mac"`
+	L2transportL2protocolCpsvTunnel                                 types.Bool                                                                      `tfsdk:"l2transport_l2protocol_cpsv_tunnel"`
+	L2transportL2protocolCpsvReverseTunnel                          types.Bool                                                                      `tfsdk:"l2transport_l2protocol_cpsv_reverse_tunnel"`
+	L2transportL2protocolCpsvDrop                                   types.Bool                                                                      `tfsdk:"l2transport_l2protocol_cpsv_drop"`
+	L2transportL2protocolCdpDrop                                    types.Bool                                                                      `tfsdk:"l2transport_l2protocol_cdp_drop"`
+	L2transportL2protocolCdpForward                                 types.Bool                                                                      `tfsdk:"l2transport_l2protocol_cdp_forward"`
+	L2transportL2protocolCdpTunnel                                  types.Bool                                                                      `tfsdk:"l2transport_l2protocol_cdp_tunnel"`
+	L2transportL2protocolCdpExperimental                            types.Int64                                                                     `tfsdk:"l2transport_l2protocol_cdp_experimental"`
+	L2transportL2protocolStpDrop                                    types.Bool                                                                      `tfsdk:"l2transport_l2protocol_stp_drop"`
+	L2transportL2protocolStpForward                                 types.Bool                                                                      `tfsdk:"l2transport_l2protocol_stp_forward"`
+	L2transportL2protocolStpTunnel                                  types.Bool                                                                      `tfsdk:"l2transport_l2protocol_stp_tunnel"`
+	L2transportL2protocolStpExperimental                            types.Int64                                                                     `tfsdk:"l2transport_l2protocol_stp_experimental"`
+	L2transportL2protocolVtpDrop                                    types.Bool                                                                      `tfsdk:"l2transport_l2protocol_vtp_drop"`
+	L2transportL2protocolVtpForward                                 types.Bool                                                                      `tfsdk:"l2transport_l2protocol_vtp_forward"`
+	L2transportL2protocolVtpTunnel                                  types.Bool                                                                      `tfsdk:"l2transport_l2protocol_vtp_tunnel"`
+	L2transportL2protocolVtpExperimental                            types.Int64                                                                     `tfsdk:"l2transport_l2protocol_vtp_experimental"`
+	L2transportL2protocolPvstDrop                                   types.Bool                                                                      `tfsdk:"l2transport_l2protocol_pvst_drop"`
+	L2transportL2protocolPvstForward                                types.Bool                                                                      `tfsdk:"l2transport_l2protocol_pvst_forward"`
+	L2transportL2protocolPvstTunnel                                 types.Bool                                                                      `tfsdk:"l2transport_l2protocol_pvst_tunnel"`
+	L2transportL2protocolPvstExperimental                           types.Int64                                                                     `tfsdk:"l2transport_l2protocol_pvst_experimental"`
 	RewriteIngressTagPopOne                                         types.Bool                                                                      `tfsdk:"rewrite_ingress_tag_pop_one"`
 	RewriteIngressTagPopTwo                                         types.Bool                                                                      `tfsdk:"rewrite_ingress_tag_pop_two"`
 	Shutdown                                                        types.Bool                                                                      `tfsdk:"shutdown"`
@@ -496,6 +515,25 @@ type InterfaceBundleEtherSubinterfaceData struct {
 	L2transportEncapsulationListExtendedDot1adPayloadEthertypePppoe types.Bool                                                                      `tfsdk:"l2transport_encapsulation_list_extended_dot1ad_payload_ethertype_pppoe"`
 	L2transportEncapsulationListExtendedDot1adIngressSourceMac      types.String                                                                    `tfsdk:"l2transport_encapsulation_list_extended_dot1ad_ingress_source_mac"`
 	L2transportEncapsulationListExtendedDot1adIngressDestinationMac types.String                                                                    `tfsdk:"l2transport_encapsulation_list_extended_dot1ad_ingress_destination_mac"`
+	L2transportL2protocolCpsvTunnel                                 types.Bool                                                                      `tfsdk:"l2transport_l2protocol_cpsv_tunnel"`
+	L2transportL2protocolCpsvReverseTunnel                          types.Bool                                                                      `tfsdk:"l2transport_l2protocol_cpsv_reverse_tunnel"`
+	L2transportL2protocolCpsvDrop                                   types.Bool                                                                      `tfsdk:"l2transport_l2protocol_cpsv_drop"`
+	L2transportL2protocolCdpDrop                                    types.Bool                                                                      `tfsdk:"l2transport_l2protocol_cdp_drop"`
+	L2transportL2protocolCdpForward                                 types.Bool                                                                      `tfsdk:"l2transport_l2protocol_cdp_forward"`
+	L2transportL2protocolCdpTunnel                                  types.Bool                                                                      `tfsdk:"l2transport_l2protocol_cdp_tunnel"`
+	L2transportL2protocolCdpExperimental                            types.Int64                                                                     `tfsdk:"l2transport_l2protocol_cdp_experimental"`
+	L2transportL2protocolStpDrop                                    types.Bool                                                                      `tfsdk:"l2transport_l2protocol_stp_drop"`
+	L2transportL2protocolStpForward                                 types.Bool                                                                      `tfsdk:"l2transport_l2protocol_stp_forward"`
+	L2transportL2protocolStpTunnel                                  types.Bool                                                                      `tfsdk:"l2transport_l2protocol_stp_tunnel"`
+	L2transportL2protocolStpExperimental                            types.Int64                                                                     `tfsdk:"l2transport_l2protocol_stp_experimental"`
+	L2transportL2protocolVtpDrop                                    types.Bool                                                                      `tfsdk:"l2transport_l2protocol_vtp_drop"`
+	L2transportL2protocolVtpForward                                 types.Bool                                                                      `tfsdk:"l2transport_l2protocol_vtp_forward"`
+	L2transportL2protocolVtpTunnel                                  types.Bool                                                                      `tfsdk:"l2transport_l2protocol_vtp_tunnel"`
+	L2transportL2protocolVtpExperimental                            types.Int64                                                                     `tfsdk:"l2transport_l2protocol_vtp_experimental"`
+	L2transportL2protocolPvstDrop                                   types.Bool                                                                      `tfsdk:"l2transport_l2protocol_pvst_drop"`
+	L2transportL2protocolPvstForward                                types.Bool                                                                      `tfsdk:"l2transport_l2protocol_pvst_forward"`
+	L2transportL2protocolPvstTunnel                                 types.Bool                                                                      `tfsdk:"l2transport_l2protocol_pvst_tunnel"`
+	L2transportL2protocolPvstExperimental                           types.Int64                                                                     `tfsdk:"l2transport_l2protocol_pvst_experimental"`
 	RewriteIngressTagPopOne                                         types.Bool                                                                      `tfsdk:"rewrite_ingress_tag_pop_one"`
 	RewriteIngressTagPopTwo                                         types.Bool                                                                      `tfsdk:"rewrite_ingress_tag_pop_two"`
 	Shutdown                                                        types.Bool                                                                      `tfsdk:"shutdown"`
@@ -1300,6 +1338,93 @@ func (data InterfaceBundleEtherSubinterface) toBody(ctx context.Context, provide
 	}
 	if !data.L2transportEncapsulationListExtendedDot1adIngressDestinationMac.IsNull() && !data.L2transportEncapsulationListExtendedDot1adIngressDestinationMac.IsUnknown() {
 		body, _ = sjson.Set(body, "Cisco-IOS-XR-um-l2-ethernet-cfg:l2transport-encapsulation.list-extended.dot1ad.ingress.destination-mac", data.L2transportEncapsulationListExtendedDot1adIngressDestinationMac.ValueString())
+	}
+	if !data.L2transportL2protocolCpsvTunnel.IsNull() && !data.L2transportL2protocolCpsvTunnel.IsUnknown() {
+		if data.L2transportL2protocolCpsvTunnel.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cpsv.tunnel", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolCpsvReverseTunnel.IsNull() && !data.L2transportL2protocolCpsvReverseTunnel.IsUnknown() {
+		if data.L2transportL2protocolCpsvReverseTunnel.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cpsv.reverse-tunnel", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolCpsvDrop.IsNull() && !data.L2transportL2protocolCpsvDrop.IsUnknown() {
+		if data.L2transportL2protocolCpsvDrop.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cpsv.drop", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolCdpDrop.IsNull() && !data.L2transportL2protocolCdpDrop.IsUnknown() {
+		if data.L2transportL2protocolCdpDrop.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.drop", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolCdpForward.IsNull() && !data.L2transportL2protocolCdpForward.IsUnknown() {
+		if data.L2transportL2protocolCdpForward.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.forward", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolCdpTunnel.IsNull() && !data.L2transportL2protocolCdpTunnel.IsUnknown() {
+		if data.L2transportL2protocolCdpTunnel.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.tunnel", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolCdpExperimental.IsNull() && !data.L2transportL2protocolCdpExperimental.IsUnknown() {
+		body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.experimental.mpls-experimental-bits", strconv.FormatInt(data.L2transportL2protocolCdpExperimental.ValueInt64(), 10))
+	}
+	if !data.L2transportL2protocolStpDrop.IsNull() && !data.L2transportL2protocolStpDrop.IsUnknown() {
+		if data.L2transportL2protocolStpDrop.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.drop", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolStpForward.IsNull() && !data.L2transportL2protocolStpForward.IsUnknown() {
+		if data.L2transportL2protocolStpForward.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.forward", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolStpTunnel.IsNull() && !data.L2transportL2protocolStpTunnel.IsUnknown() {
+		if data.L2transportL2protocolStpTunnel.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.tunnel", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolStpExperimental.IsNull() && !data.L2transportL2protocolStpExperimental.IsUnknown() {
+		body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.experimental.mpls-experimental-bits", strconv.FormatInt(data.L2transportL2protocolStpExperimental.ValueInt64(), 10))
+	}
+	if !data.L2transportL2protocolVtpDrop.IsNull() && !data.L2transportL2protocolVtpDrop.IsUnknown() {
+		if data.L2transportL2protocolVtpDrop.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.drop", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolVtpForward.IsNull() && !data.L2transportL2protocolVtpForward.IsUnknown() {
+		if data.L2transportL2protocolVtpForward.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.forward", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolVtpTunnel.IsNull() && !data.L2transportL2protocolVtpTunnel.IsUnknown() {
+		if data.L2transportL2protocolVtpTunnel.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.tunnel", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolVtpExperimental.IsNull() && !data.L2transportL2protocolVtpExperimental.IsUnknown() {
+		body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.experimental.mpls-experimental-bits", strconv.FormatInt(data.L2transportL2protocolVtpExperimental.ValueInt64(), 10))
+	}
+	if !data.L2transportL2protocolPvstDrop.IsNull() && !data.L2transportL2protocolPvstDrop.IsUnknown() {
+		if data.L2transportL2protocolPvstDrop.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.drop", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolPvstForward.IsNull() && !data.L2transportL2protocolPvstForward.IsUnknown() {
+		if data.L2transportL2protocolPvstForward.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.forward", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolPvstTunnel.IsNull() && !data.L2transportL2protocolPvstTunnel.IsUnknown() {
+		if data.L2transportL2protocolPvstTunnel.ValueBool() {
+			body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.tunnel", map[string]string{})
+		}
+	}
+	if !data.L2transportL2protocolPvstExperimental.IsNull() && !data.L2transportL2protocolPvstExperimental.IsUnknown() {
+		body, _ = sjson.Set(body, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.experimental.mpls-experimental-bits", strconv.FormatInt(data.L2transportL2protocolPvstExperimental.ValueInt64(), 10))
 	}
 	if !data.RewriteIngressTagPopOne.IsNull() && !data.RewriteIngressTagPopOne.IsUnknown() {
 		if data.RewriteIngressTagPopOne.ValueBool() {
@@ -3238,6 +3363,161 @@ func (data *InterfaceBundleEtherSubinterface) updateFromBody(ctx context.Context
 		data.L2transportEncapsulationListExtendedDot1adIngressDestinationMac = types.StringValue(value.String())
 	} else {
 		data.L2transportEncapsulationListExtendedDot1adIngressDestinationMac = types.StringNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cpsv.tunnel"); !data.L2transportL2protocolCpsvTunnel.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolCpsvTunnel = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolCpsvTunnel = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolCpsvTunnel = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cpsv.reverse-tunnel"); !data.L2transportL2protocolCpsvReverseTunnel.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolCpsvReverseTunnel = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolCpsvReverseTunnel = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolCpsvReverseTunnel = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cpsv.drop"); !data.L2transportL2protocolCpsvDrop.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolCpsvDrop = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolCpsvDrop = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolCpsvDrop = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.drop"); !data.L2transportL2protocolCdpDrop.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolCdpDrop = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolCdpDrop = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolCdpDrop = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.forward"); !data.L2transportL2protocolCdpForward.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolCdpForward = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolCdpForward = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolCdpForward = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.tunnel"); !data.L2transportL2protocolCdpTunnel.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolCdpTunnel = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolCdpTunnel = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolCdpTunnel = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.experimental.mpls-experimental-bits"); value.Exists() && value.Type == gjson.Number && !data.L2transportL2protocolCdpExperimental.IsNull() {
+		data.L2transportL2protocolCdpExperimental = types.Int64Value(value.Int())
+	} else {
+		data.L2transportL2protocolCdpExperimental = types.Int64Null()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.drop"); !data.L2transportL2protocolStpDrop.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolStpDrop = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolStpDrop = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolStpDrop = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.forward"); !data.L2transportL2protocolStpForward.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolStpForward = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolStpForward = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolStpForward = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.tunnel"); !data.L2transportL2protocolStpTunnel.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolStpTunnel = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolStpTunnel = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolStpTunnel = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.experimental.mpls-experimental-bits"); value.Exists() && value.Type == gjson.Number && !data.L2transportL2protocolStpExperimental.IsNull() {
+		data.L2transportL2protocolStpExperimental = types.Int64Value(value.Int())
+	} else {
+		data.L2transportL2protocolStpExperimental = types.Int64Null()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.drop"); !data.L2transportL2protocolVtpDrop.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolVtpDrop = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolVtpDrop = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolVtpDrop = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.forward"); !data.L2transportL2protocolVtpForward.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolVtpForward = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolVtpForward = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolVtpForward = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.tunnel"); !data.L2transportL2protocolVtpTunnel.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolVtpTunnel = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolVtpTunnel = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolVtpTunnel = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.experimental.mpls-experimental-bits"); value.Exists() && value.Type == gjson.Number && !data.L2transportL2protocolVtpExperimental.IsNull() {
+		data.L2transportL2protocolVtpExperimental = types.Int64Value(value.Int())
+	} else {
+		data.L2transportL2protocolVtpExperimental = types.Int64Null()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.drop"); !data.L2transportL2protocolPvstDrop.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolPvstDrop = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolPvstDrop = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolPvstDrop = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.forward"); !data.L2transportL2protocolPvstForward.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolPvstForward = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolPvstForward = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolPvstForward = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.tunnel"); !data.L2transportL2protocolPvstTunnel.IsNull() {
+		if value.Exists() {
+			data.L2transportL2protocolPvstTunnel = types.BoolValue(true)
+		} else {
+			data.L2transportL2protocolPvstTunnel = types.BoolValue(false)
+		}
+	} else {
+		data.L2transportL2protocolPvstTunnel = types.BoolNull()
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.experimental.mpls-experimental-bits"); value.Exists() && value.Type == gjson.Number && !data.L2transportL2protocolPvstExperimental.IsNull() {
+		data.L2transportL2protocolPvstExperimental = types.Int64Value(value.Int())
+	} else {
+		data.L2transportL2protocolPvstExperimental = types.Int64Null()
 	}
 	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-l2-ethernet-cfg:rewrite.ingress.tag.pop.one"); !data.RewriteIngressTagPopOne.IsNull() {
 		if value.Exists() {
@@ -5864,6 +6144,93 @@ func (data *InterfaceBundleEtherSubinterface) fromBody(ctx context.Context, res 
 	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-l2-ethernet-cfg:l2transport-encapsulation.list-extended.dot1ad.ingress.destination-mac"); value.Exists() && (value.Type == gjson.String || value.Type == gjson.Number) {
 		data.L2transportEncapsulationListExtendedDot1adIngressDestinationMac = types.StringValue(value.String())
 	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cpsv.tunnel"); value.Exists() {
+		data.L2transportL2protocolCpsvTunnel = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolCpsvTunnel = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cpsv.reverse-tunnel"); value.Exists() {
+		data.L2transportL2protocolCpsvReverseTunnel = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolCpsvReverseTunnel = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cpsv.drop"); value.Exists() {
+		data.L2transportL2protocolCpsvDrop = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolCpsvDrop = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.drop"); value.Exists() {
+		data.L2transportL2protocolCdpDrop = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolCdpDrop = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.forward"); value.Exists() {
+		data.L2transportL2protocolCdpForward = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolCdpForward = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.tunnel"); value.Exists() {
+		data.L2transportL2protocolCdpTunnel = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolCdpTunnel = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.experimental.mpls-experimental-bits"); value.Exists() && value.Type == gjson.Number {
+		data.L2transportL2protocolCdpExperimental = types.Int64Value(value.Int())
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.drop"); value.Exists() {
+		data.L2transportL2protocolStpDrop = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolStpDrop = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.forward"); value.Exists() {
+		data.L2transportL2protocolStpForward = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolStpForward = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.tunnel"); value.Exists() {
+		data.L2transportL2protocolStpTunnel = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolStpTunnel = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.experimental.mpls-experimental-bits"); value.Exists() && value.Type == gjson.Number {
+		data.L2transportL2protocolStpExperimental = types.Int64Value(value.Int())
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.drop"); value.Exists() {
+		data.L2transportL2protocolVtpDrop = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolVtpDrop = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.forward"); value.Exists() {
+		data.L2transportL2protocolVtpForward = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolVtpForward = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.tunnel"); value.Exists() {
+		data.L2transportL2protocolVtpTunnel = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolVtpTunnel = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.experimental.mpls-experimental-bits"); value.Exists() && value.Type == gjson.Number {
+		data.L2transportL2protocolVtpExperimental = types.Int64Value(value.Int())
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.drop"); value.Exists() {
+		data.L2transportL2protocolPvstDrop = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolPvstDrop = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.forward"); value.Exists() {
+		data.L2transportL2protocolPvstForward = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolPvstForward = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.tunnel"); value.Exists() {
+		data.L2transportL2protocolPvstTunnel = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolPvstTunnel = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.experimental.mpls-experimental-bits"); value.Exists() && value.Type == gjson.Number {
+		data.L2transportL2protocolPvstExperimental = types.Int64Value(value.Int())
+	}
 	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-l2-ethernet-cfg:rewrite.ingress.tag.pop.one"); value.Exists() {
 		data.RewriteIngressTagPopOne = types.BoolValue(true)
 	} else {
@@ -7450,6 +7817,93 @@ func (data *InterfaceBundleEtherSubinterfaceData) fromBody(ctx context.Context, 
 	}
 	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-l2-ethernet-cfg:l2transport-encapsulation.list-extended.dot1ad.ingress.destination-mac"); value.Exists() && (value.Type == gjson.String || value.Type == gjson.Number) {
 		data.L2transportEncapsulationListExtendedDot1adIngressDestinationMac = types.StringValue(value.String())
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cpsv.tunnel"); value.Exists() {
+		data.L2transportL2protocolCpsvTunnel = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolCpsvTunnel = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cpsv.reverse-tunnel"); value.Exists() {
+		data.L2transportL2protocolCpsvReverseTunnel = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolCpsvReverseTunnel = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cpsv.drop"); value.Exists() {
+		data.L2transportL2protocolCpsvDrop = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolCpsvDrop = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.drop"); value.Exists() {
+		data.L2transportL2protocolCdpDrop = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolCdpDrop = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.forward"); value.Exists() {
+		data.L2transportL2protocolCdpForward = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolCdpForward = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.tunnel"); value.Exists() {
+		data.L2transportL2protocolCdpTunnel = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolCdpTunnel = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.cdp.experimental.mpls-experimental-bits"); value.Exists() && value.Type == gjson.Number {
+		data.L2transportL2protocolCdpExperimental = types.Int64Value(value.Int())
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.drop"); value.Exists() {
+		data.L2transportL2protocolStpDrop = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolStpDrop = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.forward"); value.Exists() {
+		data.L2transportL2protocolStpForward = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolStpForward = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.tunnel"); value.Exists() {
+		data.L2transportL2protocolStpTunnel = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolStpTunnel = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.stp.experimental.mpls-experimental-bits"); value.Exists() && value.Type == gjson.Number {
+		data.L2transportL2protocolStpExperimental = types.Int64Value(value.Int())
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.drop"); value.Exists() {
+		data.L2transportL2protocolVtpDrop = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolVtpDrop = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.forward"); value.Exists() {
+		data.L2transportL2protocolVtpForward = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolVtpForward = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.tunnel"); value.Exists() {
+		data.L2transportL2protocolVtpTunnel = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolVtpTunnel = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.vtp.experimental.mpls-experimental-bits"); value.Exists() && value.Type == gjson.Number {
+		data.L2transportL2protocolVtpExperimental = types.Int64Value(value.Int())
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.drop"); value.Exists() {
+		data.L2transportL2protocolPvstDrop = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolPvstDrop = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.forward"); value.Exists() {
+		data.L2transportL2protocolPvstForward = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolPvstForward = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.tunnel"); value.Exists() {
+		data.L2transportL2protocolPvstTunnel = types.BoolValue(true)
+	} else {
+		data.L2transportL2protocolPvstTunnel = types.BoolValue(false)
+	}
+	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport.Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol.pvst.experimental.mpls-experimental-bits"); value.Exists() && value.Type == gjson.Number {
+		data.L2transportL2protocolPvstExperimental = types.Int64Value(value.Int())
 	}
 	if value := gjson.GetBytes(res, "Cisco-IOS-XR-um-l2-ethernet-cfg:rewrite.ingress.tag.pop.one"); value.Exists() {
 		data.RewriteIngressTagPopOne = types.BoolValue(true)
@@ -9934,6 +10388,63 @@ func (data *InterfaceBundleEtherSubinterface) getDeletedItems(ctx context.Contex
 	if !state.RewriteIngressTagPopOne.IsNull() && data.RewriteIngressTagPopOne.IsNull() {
 		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-l2-ethernet-cfg:rewrite/ingress/tag/pop/one"))
 	}
+	if !state.L2transportL2protocolPvstExperimental.IsNull() && data.L2transportL2protocolPvstExperimental.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/experimental/mpls-experimental-bits"))
+	}
+	if !state.L2transportL2protocolPvstTunnel.IsNull() && data.L2transportL2protocolPvstTunnel.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/tunnel"))
+	}
+	if !state.L2transportL2protocolPvstForward.IsNull() && data.L2transportL2protocolPvstForward.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/forward"))
+	}
+	if !state.L2transportL2protocolPvstDrop.IsNull() && data.L2transportL2protocolPvstDrop.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/drop"))
+	}
+	if !state.L2transportL2protocolVtpExperimental.IsNull() && data.L2transportL2protocolVtpExperimental.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/experimental/mpls-experimental-bits"))
+	}
+	if !state.L2transportL2protocolVtpTunnel.IsNull() && data.L2transportL2protocolVtpTunnel.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/tunnel"))
+	}
+	if !state.L2transportL2protocolVtpForward.IsNull() && data.L2transportL2protocolVtpForward.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/forward"))
+	}
+	if !state.L2transportL2protocolVtpDrop.IsNull() && data.L2transportL2protocolVtpDrop.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/drop"))
+	}
+	if !state.L2transportL2protocolStpExperimental.IsNull() && data.L2transportL2protocolStpExperimental.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/experimental/mpls-experimental-bits"))
+	}
+	if !state.L2transportL2protocolStpTunnel.IsNull() && data.L2transportL2protocolStpTunnel.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/tunnel"))
+	}
+	if !state.L2transportL2protocolStpForward.IsNull() && data.L2transportL2protocolStpForward.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/forward"))
+	}
+	if !state.L2transportL2protocolStpDrop.IsNull() && data.L2transportL2protocolStpDrop.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/drop"))
+	}
+	if !state.L2transportL2protocolCdpExperimental.IsNull() && data.L2transportL2protocolCdpExperimental.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/experimental/mpls-experimental-bits"))
+	}
+	if !state.L2transportL2protocolCdpTunnel.IsNull() && data.L2transportL2protocolCdpTunnel.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/tunnel"))
+	}
+	if !state.L2transportL2protocolCdpForward.IsNull() && data.L2transportL2protocolCdpForward.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/forward"))
+	}
+	if !state.L2transportL2protocolCdpDrop.IsNull() && data.L2transportL2protocolCdpDrop.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/drop"))
+	}
+	if !state.L2transportL2protocolCpsvDrop.IsNull() && data.L2transportL2protocolCpsvDrop.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cpsv/drop"))
+	}
+	if !state.L2transportL2protocolCpsvReverseTunnel.IsNull() && data.L2transportL2protocolCpsvReverseTunnel.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cpsv/reverse-tunnel"))
+	}
+	if !state.L2transportL2protocolCpsvTunnel.IsNull() && data.L2transportL2protocolCpsvTunnel.IsNull() {
+		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cpsv/tunnel"))
+	}
 	if !state.L2transportEncapsulationListExtendedDot1adIngressDestinationMac.IsNull() && data.L2transportEncapsulationListExtendedDot1adIngressDestinationMac.IsNull() {
 		deletedItems = append(deletedItems, path.Join(state.getPath(), "Cisco-IOS-XR-um-l2-ethernet-cfg:l2transport-encapsulation/list-extended/dot1ad/ingress/destination-mac"))
 	}
@@ -10873,6 +11384,51 @@ func (data *InterfaceBundleEtherSubinterface) getEmptyLeafsDelete(ctx context.Co
 	if !data.RewriteIngressTagPopOne.IsNull() && !data.RewriteIngressTagPopOne.ValueBool() {
 		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-l2-ethernet-cfg:rewrite/ingress/tag/pop/one"))
 	}
+	if !data.L2transportL2protocolPvstTunnel.IsNull() && !data.L2transportL2protocolPvstTunnel.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/tunnel"))
+	}
+	if !data.L2transportL2protocolPvstForward.IsNull() && !data.L2transportL2protocolPvstForward.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/forward"))
+	}
+	if !data.L2transportL2protocolPvstDrop.IsNull() && !data.L2transportL2protocolPvstDrop.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/drop"))
+	}
+	if !data.L2transportL2protocolVtpTunnel.IsNull() && !data.L2transportL2protocolVtpTunnel.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/tunnel"))
+	}
+	if !data.L2transportL2protocolVtpForward.IsNull() && !data.L2transportL2protocolVtpForward.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/forward"))
+	}
+	if !data.L2transportL2protocolVtpDrop.IsNull() && !data.L2transportL2protocolVtpDrop.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/drop"))
+	}
+	if !data.L2transportL2protocolStpTunnel.IsNull() && !data.L2transportL2protocolStpTunnel.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/tunnel"))
+	}
+	if !data.L2transportL2protocolStpForward.IsNull() && !data.L2transportL2protocolStpForward.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/forward"))
+	}
+	if !data.L2transportL2protocolStpDrop.IsNull() && !data.L2transportL2protocolStpDrop.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/drop"))
+	}
+	if !data.L2transportL2protocolCdpTunnel.IsNull() && !data.L2transportL2protocolCdpTunnel.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/tunnel"))
+	}
+	if !data.L2transportL2protocolCdpForward.IsNull() && !data.L2transportL2protocolCdpForward.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/forward"))
+	}
+	if !data.L2transportL2protocolCdpDrop.IsNull() && !data.L2transportL2protocolCdpDrop.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/drop"))
+	}
+	if !data.L2transportL2protocolCpsvDrop.IsNull() && !data.L2transportL2protocolCpsvDrop.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cpsv/drop"))
+	}
+	if !data.L2transportL2protocolCpsvReverseTunnel.IsNull() && !data.L2transportL2protocolCpsvReverseTunnel.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cpsv/reverse-tunnel"))
+	}
+	if !data.L2transportL2protocolCpsvTunnel.IsNull() && !data.L2transportL2protocolCpsvTunnel.ValueBool() {
+		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cpsv/tunnel"))
+	}
 	if !data.L2transportEncapsulationListExtendedDot1adPayloadEthertypePppoe.IsNull() && !data.L2transportEncapsulationListExtendedDot1adPayloadEthertypePppoe.ValueBool() {
 		emptyLeafsDelete = append(emptyLeafsDelete, path.Join(data.getPath(), "Cisco-IOS-XR-um-l2-ethernet-cfg:l2transport-encapsulation/list-extended/dot1ad/payload-ethertype-pppoe"))
 	}
@@ -11805,6 +12361,63 @@ func (data *InterfaceBundleEtherSubinterface) getDeletePaths(ctx context.Context
 	}
 	if !data.RewriteIngressTagPopOne.IsNull() {
 		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-l2-ethernet-cfg:rewrite/ingress/tag/pop/one"))
+	}
+	if !data.L2transportL2protocolPvstExperimental.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/experimental/mpls-experimental-bits"))
+	}
+	if !data.L2transportL2protocolPvstTunnel.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/tunnel"))
+	}
+	if !data.L2transportL2protocolPvstForward.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/forward"))
+	}
+	if !data.L2transportL2protocolPvstDrop.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/pvst/drop"))
+	}
+	if !data.L2transportL2protocolVtpExperimental.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/experimental/mpls-experimental-bits"))
+	}
+	if !data.L2transportL2protocolVtpTunnel.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/tunnel"))
+	}
+	if !data.L2transportL2protocolVtpForward.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/forward"))
+	}
+	if !data.L2transportL2protocolVtpDrop.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/vtp/drop"))
+	}
+	if !data.L2transportL2protocolStpExperimental.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/experimental/mpls-experimental-bits"))
+	}
+	if !data.L2transportL2protocolStpTunnel.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/tunnel"))
+	}
+	if !data.L2transportL2protocolStpForward.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/forward"))
+	}
+	if !data.L2transportL2protocolStpDrop.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/stp/drop"))
+	}
+	if !data.L2transportL2protocolCdpExperimental.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/experimental/mpls-experimental-bits"))
+	}
+	if !data.L2transportL2protocolCdpTunnel.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/tunnel"))
+	}
+	if !data.L2transportL2protocolCdpForward.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/forward"))
+	}
+	if !data.L2transportL2protocolCdpDrop.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cdp/drop"))
+	}
+	if !data.L2transportL2protocolCpsvDrop.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cpsv/drop"))
+	}
+	if !data.L2transportL2protocolCpsvReverseTunnel.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cpsv/reverse-tunnel"))
+	}
+	if !data.L2transportL2protocolCpsvTunnel.IsNull() {
+		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-if-l2transport-cfg:l2transport/Cisco-IOS-XR-um-l2-ethernet-cfg:l2protocol/cpsv/tunnel"))
 	}
 	if !data.L2transportEncapsulationListExtendedDot1adIngressDestinationMac.IsNull() {
 		deletePaths = append(deletePaths, path.Join(data.getPath(), "Cisco-IOS-XR-um-l2-ethernet-cfg:l2transport-encapsulation/list-extended/dot1ad/ingress/destination-mac"))
